@@ -9,12 +9,18 @@
   "scope": "https://www.marathibookreviews.in/",
   "display": "standalone",
   "background_color": "#fffaf1",
-  "theme_color": "#17594d",
+  "theme_color": "#17594e",
   "categories": ["books", "education"],
   "icons": [
     {
       "src": "https://blogger.googleusercontent.com/img/a/AVvXsEiEmEK07pqp3HoxGdNGd-9liMvx3gk825W5d43iEMyr_E28Qns-9aop_26XScdrxVHb95ShwtbXCZjvEb6WSsnqJ3-G5qaLM8uOYpE9cKH0nmBpJuGzssuBWi3mW8VF9UoQlQQVqXfPDnDfCMUsYIY7D9bX9RIEa7p9r6m3opKO3Ld2EleoUkFGecGeHQpy=s192",
       "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://akshayGudhate.github.io/marathibookreviews-manifest/owl-open.png",
+      "sizes": "500x500",
       "type": "image/png",
       "purpose": "any"
     },
